@@ -21,7 +21,7 @@ I build responsive, accessible, and polished websites for businesses, startups, 
 
 ## 📫 Contact
 - Portfolio: https://d-hubtech.netlify.app/
-- Email: codingexpert1986@gmail.com
+- Email: dhubtech01@gmail.com
 - WhatsApp: +234 816 961 5541
 
 > Good websites make interactions smooth and comfortable. Good design makes digital tools easy to understand and pleasant to use.
